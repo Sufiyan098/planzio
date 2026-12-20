@@ -1,0 +1,92 @@
+.theme-dark {
+  --muted: #6b7280;
+  --text: #f3f4f6;
+  --sub: #9ca3af;
+  --brand: #0f172a;
+  --ok: #38bdf8;
+  --warn: #fbbf24;
+  --error: #f87171;
+  --border: rgba(255, 255, 255, 0.1);
+  --btn-border: rgba(255, 255, 255, 0.15);
+  --btn-hover-border: #38bdf8;
+  --btn-color: rgba(255, 255, 255, 0.05);
+  --btn-text: #f3f4f6;
+  --dayCard-color: rgba(30, 41, 59, 0.5);
+  --track-text: #f3f4f6;
+  --num-color: #f3f4f6;
+  --bg-gradient: radial-gradient(
+    circle at 50% 0%,
+    #1e293b 0%,
+    #0f172a 70%,
+    #020617 100%
+  );
+  --main-font: "Inter", system-ui, sans-serif;
+  
+  /* Chatbot Variables */
+  --chat-user-bg: #38bdf8;
+  --chat-user-text: #ffffff;
+  --chat-ai-bg: rgba(255, 255, 255, 0.05);
+  --chat-ai-text: #f3f4f6;
+  --chat-accent: #38bdf8;
+  --chat-border: rgba(255, 255, 255, 0.1);
+}
+
+.theme-dark body {
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--main-font);
+}
+
+.theme-dark .card {
+  background: var(--dayCard-color);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.theme-dark .card:hover {
+  border-color: rgba(56, 189, 248, 0.4);
+  transform: translateY(-2px);
+}
+
+[data-theme="dark"] .btn {
+  background: var(--btn-color);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+[data-theme="dark"] .btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--btn-hover-border);
+}
+
+:root[data-theme="dark"] .bar > span,
+:root[data-theme="dark"] .prog > span {
+  background: linear-gradient(90deg, #0ea5e9 0%, #38bdf8 100%);
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.3);
+}
+
+:root[data-theme="dark"] .level-0 {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+}
+
+:root[data-theme="dark"] .level-1 {
+  background-color: #0c4a6e;
+}
+
+:root[data-theme="dark"] .level-2 {
+  background-color: #075985;
+}
+
+:root[data-theme="dark"] .level-3 {
+  background-color: #0369a1;
+}
+
+:root[data-theme="dark"] .level-4 {
+  background-color: #0ea5e9;
+}

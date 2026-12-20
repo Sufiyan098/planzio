@@ -1,0 +1,92 @@
+:root[data-theme="royal"] {
+  --muted: #a16207;
+  --text: #fefce8;
+  --sub: #fde68a;
+  --brand: #451a03;
+  --ok: #fbbf24;
+  --warn: #f59e0b;
+  --error: #ef4444;
+  --border: rgba(251, 191, 36, 0.1);
+  --btn-border: rgba(251, 191, 36, 0.2);
+  --btn-hover-border: #fbbf24;
+  --btn-color: rgba(251, 191, 36, 0.05);
+  --btn-text: #fefce8;
+  --dayCard-color: rgba(69, 26, 3, 0.6);
+  --track-text: #fefce8;
+  --num-color: #fefce8;
+  --bg-gradient: radial-gradient(
+    circle at 50% 0%,
+    #451a03 0%,
+    #2a0d02 70%,
+    #170701 100%
+  );
+  --main-font: "Playfair Display", serif;
+
+  /* Chatbot Variables */
+  --chat-user-bg: #fbbf24;
+  --chat-user-text: #451a03;
+  --chat-ai-bg: rgba(251, 191, 36, 0.05);
+  --chat-ai-text: #fefce8;
+  --chat-accent: #fbbf24;
+  --chat-border: rgba(251, 191, 36, 0.15);
+}
+
+[data-theme="royal"] body {
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--main-font);
+}
+
+[data-theme="royal"] .card {
+  background: var(--dayCard-color);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+[data-theme="royal"] .card:hover {
+  border-color: rgba(251, 191, 36, 0.4);
+  transform: translateY(-2px);
+}
+
+[data-theme="royal"] .btn {
+  background: var(--btn-color);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+[data-theme="royal"] .btn:hover {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: var(--btn-hover-border);
+}
+
+:root[data-theme="royal"] .bar > span,
+:root[data-theme="royal"] .prog > span {
+  background: linear-gradient(90deg, #d97706 0%, #fbbf24 100%);
+  box-shadow: 0 0 15px rgba(251, 191, 36, 0.3);
+}
+
+:root[data-theme="royal"] .level-0 {
+  background-color: #451a03;
+  border: 1px solid #78350f;
+}
+
+:root[data-theme="royal"] .level-1 {
+  background-color: #92400e;
+}
+
+:root[data-theme="royal"] .level-2 {
+  background-color: #b45309;
+}
+
+:root[data-theme="royal"] .level-3 {
+  background-color: #d97706;
+}
+
+:root[data-theme="royal"] .level-4 {
+  background-color: #fbbf24;
+}

@@ -1,0 +1,116 @@
+.theme-aurora {
+  --muted: #a5b4fc;
+  --text: #e0e7ff;
+  --sub: #c7d2fe;
+  --brand: rgba(15, 15, 25, 0.9);
+  --ok: #a78bfa;
+  --warn: #fbbf24;
+  --border: rgba(139, 92, 246, 0.2);
+  --btn-border: rgba(139, 92, 246, 0.4);
+  --btn-hover-border: #a78bfa;
+  --btn-color: rgba(139, 92, 246, 0.15);
+  --btn-text: #e0e7ff;
+  --dayCard-color: rgba(30, 30, 50, 0.6);
+  --track-text: #c7d2fe;
+  --num-color: #e0e7ff;
+  --bg-gradient: radial-gradient(
+    circle at 20% 20%,
+    rgba(139, 92, 246, 0.2) 0%,
+    transparent 50%
+  ),
+  radial-gradient(
+    circle at 80% 80%,
+    rgba(34, 211, 238, 0.15) 0%,
+    transparent 50%
+  ),
+  radial-gradient(
+    circle at 50% 50%,
+    rgba(236, 72, 153, 0.1) 0%,
+    transparent 60%
+  ),
+  linear-gradient(180deg, #0a0a14 0%, #0f0f1a 50%, #0a0a14 100%);
+  --glow: 0 0 20px rgba(139, 92, 246, 0.4), 0 0 40px rgba(34, 211, 238, 0.2);
+  --accent-primary: #a78bfa;
+  --accent-secondary: #22d3ee;
+  --accent-tertiary: #ec4899;
+  --main-font: "Inter", "SF Pro Display", sans-serif;
+
+  /* Chatbot Variables */
+  --chat-user-bg: #a78bfa;
+  --chat-user-text: #ffffff;
+  --chat-ai-bg: rgba(139, 92, 246, 0.1);
+  --chat-ai-text: #e0e7ff;
+  --chat-accent: #a78bfa;
+  --chat-border: rgba(139, 92, 246, 0.2);
+}
+
+[data-theme="aurora"] body {
+  background: var(--bg-gradient);
+  color: var(--text);
+  font-family: var(--main-font);
+}
+
+[data-theme="aurora"] h1,
+[data-theme="aurora"] h2,
+[data-theme="aurora"] h3 {
+  color: var(--ok);
+  text-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+}
+
+[data-theme="aurora"] .card {
+  background: var(--dayCard-color);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), var(--glow);
+  transition: all 0.3s ease;
+}
+
+[data-theme="aurora"] .card:hover {
+  border-color: var(--ok);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4), 0 0 30px rgba(139, 92, 246, 0.3);
+}
+
+[data-theme="aurora"] .btn {
+  background: var(--btn-color);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  backdrop-filter: blur(10px);
+  transition: all 0.25s ease-in-out;
+}
+
+[data-theme="aurora"] .btn:hover {
+  border-color: var(--btn-hover-border);
+  background: rgba(139, 92, 246, 0.25);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+}
+
+:root[data-theme="aurora"] .bar > span,
+:root[data-theme="aurora"] .prog > span {
+  background: linear-gradient(90deg, #a78bfa 0%, #22d3ee 50%, #ec4899 100%);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+:root[data-theme="aurora"] .level-0 {
+  background-color: rgba(15, 15, 30, 0.8);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+:root[data-theme="aurora"] .level-1 {
+  background-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 0 8px rgba(139, 92, 246, 0.3);
+}
+
+:root[data-theme="aurora"] .level-2 {
+  background: linear-gradient(135deg, #a78bfa, #22d3ee);
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.5);
+}
+
+:root[data-theme="aurora"] .level-3 {
+  background: linear-gradient(135deg, #22d3ee, #ec4899);
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.5);
+}
+
+:root[data-theme="aurora"] .level-4 {
+  background: linear-gradient(135deg, #ec4899, #f472b6);
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.6);
+}

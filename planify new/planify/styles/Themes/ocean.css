@@ -1,0 +1,92 @@
+.theme-ocean {
+  --muted: #64748b;
+  --text: #f1f5f9;
+  --sub: #94a3b8;
+  --brand: #0f172a;
+  --ok: #22d3ee;
+  --warn: #fbbf24;
+  --error: #f43f5e;
+  --border: rgba(34, 211, 238, 0.1);
+  --btn-border: rgba(34, 211, 238, 0.2);
+  --btn-hover-border: #22d3ee;
+  --btn-color: rgba(34, 211, 238, 0.05);
+  --btn-text: #f1f5f9;
+  --dayCard-color: rgba(15, 23, 42, 0.6);
+  --track-text: #f1f5f9;
+  --num-color: #f1f5f9;
+  --bg-gradient: radial-gradient(
+    circle at 50% 0%,
+    #083344 0%,
+    #0f172a 70%,
+    #020617 100%
+  );
+  --main-font: "Inter", system-ui, sans-serif;
+
+  /* Chatbot Variables */
+  --chat-user-bg: #22d3ee;
+  --chat-user-text: #083344;
+  --chat-ai-bg: rgba(34, 211, 238, 0.05);
+  --chat-ai-text: #f1f5f9;
+  --chat-accent: #22d3ee;
+  --chat-border: rgba(34, 211, 238, 0.15);
+}
+
+.theme-ocean body {
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--main-font);
+}
+
+.theme-ocean .card {
+  background: var(--dayCard-color);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.theme-ocean .card:hover {
+  border-color: rgba(34, 211, 238, 0.4);
+  transform: translateY(-2px);
+}
+
+.theme-ocean .btn {
+  background: var(--btn-color);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.theme-ocean .btn:hover {
+  background: rgba(34, 211, 238, 0.1);
+  border-color: var(--btn-hover-border);
+}
+
+.theme-ocean .bar > span,
+.theme-ocean .prog > span {
+  background: linear-gradient(90deg, #0891b2 0%, #22d3ee 100%);
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.3);
+}
+
+.theme-ocean .level-0 {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+}
+
+.theme-ocean .level-1 {
+  background-color: #164e63;
+}
+
+.theme-ocean .level-2 {
+  background-color: #0891b2;
+}
+
+.theme-ocean .level-3 {
+  background-color: #0ea5e9;
+}
+
+.theme-ocean .level-4 {
+  background-color: #22d3ee;
+}

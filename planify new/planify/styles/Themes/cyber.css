@@ -1,0 +1,96 @@
+:root[data-theme="cyber"] {
+  --muted: #6b7280;
+  --text: #00ff88;
+  --sub: #00cc66;
+  --brand: #0a0a0a;
+  --ok: #00ff88;
+  --warn: #facc15;
+  --error: #ff0055;
+  --border: rgba(0, 255, 136, 0.1);
+  --btn-border: rgba(0, 255, 136, 0.3);
+  --btn-hover-border: #00ff88;
+  --btn-color: rgba(0, 0, 0, 0.8);
+  --btn-text: #00ff88;
+  --dayCard-color: rgba(10, 10, 10, 0.8);
+  --track-text: #00ff88;
+  --num-color: #00ff88;
+  --bg-gradient: radial-gradient(
+    circle at 50% 50%,
+    #0d1117 0%,
+    #050505 100%
+  );
+  --main-font: "Share Tech Mono", monospace;
+  --glow: 0 0 10px rgba(0, 255, 136, 0.3);
+
+  /* Chatbot Variables */
+  --chat-user-bg: #00ff88;
+  --chat-user-text: #000000;
+  --chat-ai-bg: rgba(0, 255, 136, 0.05);
+  --chat-ai-text: #00ff88;
+  --chat-accent: #00ff88;
+  --chat-border: rgba(0, 255, 136, 0.2);
+}
+
+[data-theme="cyber"] body {
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--main-font);
+  letter-spacing: 0.5px;
+}
+
+[data-theme="cyber"] .card {
+  background: var(--dayCard-color);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(8px);
+  border-radius: 8px;
+  box-shadow: var(--glow);
+  transition: all 0.3s ease;
+}
+
+[data-theme="cyber"] .card:hover {
+  border-color: var(--ok);
+  box-shadow: 0 0 20px rgba(0, 255, 136, 0.4);
+}
+
+[data-theme="cyber"] .btn {
+  background: var(--btn-color);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+[data-theme="cyber"] .btn:hover {
+  background: rgba(0, 255, 136, 0.1);
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+:root[data-theme="cyber"] .bar > span,
+:root[data-theme="cyber"] .prog > span {
+  background: linear-gradient(90deg, #00cc66 0%, #00ff88 100%);
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+}
+
+:root[data-theme="cyber"] .level-0 {
+  background-color: #111111;
+  border: 1px solid #1a1a1a;
+}
+
+:root[data-theme="cyber"] .level-1 {
+  background-color: #003d19;
+}
+
+:root[data-theme="cyber"] .level-2 {
+  background-color: #00662d;
+}
+
+:root[data-theme="cyber"] .level-3 {
+  background-color: #00cc66;
+}
+
+:root[data-theme="cyber"] .level-4 {
+  background-color: #00ff88;
+}

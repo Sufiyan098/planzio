@@ -1,0 +1,92 @@
+.theme-forest {
+  --muted: #4d7c0f;
+  --text: #f0fdf4;
+  --sub: #86efac;
+  --brand: #064e3b;
+  --ok: #4ade80;
+  --warn: #facc15;
+  --error: #fb7185;
+  --border: rgba(74, 222, 128, 0.1);
+  --btn-border: rgba(74, 222, 128, 0.2);
+  --btn-hover-border: #4ade80;
+  --btn-color: rgba(74, 222, 128, 0.05);
+  --btn-text: #f0fdf4;
+  --dayCard-color: rgba(2, 44, 34, 0.6);
+  --track-text: #f0fdf4;
+  --num-color: #f0fdf4;
+  --bg-gradient: radial-gradient(
+    circle at 50% 0%,
+    #064e3b 0%,
+    #022c22 70%,
+    #011511 100%
+  );
+  --main-font: "Inter", system-ui, sans-serif;
+
+  /* Chatbot Variables */
+  --chat-user-bg: #4ade80;
+  --chat-user-text: #064e3b;
+  --chat-ai-bg: rgba(74, 222, 128, 0.05);
+  --chat-ai-text: #f0fdf4;
+  --chat-accent: #4ade80;
+  --chat-border: rgba(74, 222, 128, 0.15);
+}
+
+.theme-forest body {
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--main-font);
+}
+
+.theme-forest .card {
+  background: var(--dayCard-color);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.theme-forest .card:hover {
+  border-color: rgba(74, 222, 128, 0.4);
+  transform: translateY(-2px);
+}
+
+.theme-forest .btn {
+  background: var(--btn-color);
+  border: 1px solid var(--btn-border);
+  color: var(--btn-text);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.theme-forest .btn:hover {
+  background: rgba(74, 222, 128, 0.1);
+  border-color: var(--btn-hover-border);
+}
+
+.theme-forest .bar > span,
+.theme-forest .prog > span {
+  background: linear-gradient(90deg, #16a34a 0%, #4ade80 100%);
+  box-shadow: 0 0 15px rgba(74, 222, 128, 0.3);
+}
+
+.theme-forest .level-0 {
+  background-color: #064e3b;
+  border: 1px solid #065f46;
+}
+
+.theme-forest .level-1 {
+  background-color: #14532d;
+}
+
+.theme-forest .level-2 {
+  background-color: #166534;
+}
+
+.theme-forest .level-3 {
+  background-color: #16a34a;
+}
+
+.theme-forest .level-4 {
+  background-color: #22c55e;
+}

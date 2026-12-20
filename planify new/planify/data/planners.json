@@ -1,0 +1,1292 @@
+[
+  {
+    "_id": "1773762050412",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Skills",
+      "learningGoals": "pyhton",
+      "actionPlans": "10 coding problems",
+      "buildingProjects": "webapp",
+      "productivityGoals": "cto",
+      "duration": "1",
+      "timeAllocation": "12",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Reflection",
+        "1": "Deep Learning",
+        "2": "Practice & Application",
+        "3": "Deep Learning",
+        "4": "Practice & Application",
+        "5": "Building & Projects",
+        "6": "Review & Planning"
+      },
+      "curriculum": {
+        "Deep Learning": [
+          "Study: pyhton - Fundamentals",
+          "Study: pyhton - Core Concepts",
+          "Study: pyhton - Advanced Topics",
+          "Study: pyhton - Mastery"
+        ],
+        "Practice & Application": [
+          "Practice: pyhton exercises",
+          "Apply: pyhton to real scenarios",
+          "Practice: pyhton problems",
+          "Apply: Beginner skills"
+        ],
+        "Building & Projects": [
+          "Build: webapp - Phase 1",
+          "Build: webapp - Phase 2",
+          "Build: webapp - Phase 3",
+          "Build: webapp - Final touches"
+        ],
+        "Review & Reflection": [
+          "Weekly review: wins/blockers",
+          "Progress assessment",
+          "Next week planning",
+          "Skill gap analysis"
+        ]
+      },
+      "summary": "Your personalized 1-year plan for pyhton. Based on your Beginner skill level and Skills focus area."
+    },
+    "createdAt": "2026-03-17T15:40:50.412Z",
+    "updatedAt": "2026-03-17T15:40:50.412Z"
+  },
+  {
+    "_id": "1773767537306",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Knowledge",
+      "learningGoals": "biology",
+      "actionPlans": "learn about neuron",
+      "buildingProjects": "a 3d web for biology",
+      "productivityGoals": "i manage fathers business",
+      "duration": "3",
+      "timeAllocation": "18",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "lazyness"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Reflection",
+        "1": "Deep Learning",
+        "2": "Practice & Application",
+        "3": "Deep Learning",
+        "4": "Practice & Application",
+        "5": "Building & Projects",
+        "6": "Review & Planning"
+      },
+      "curriculum": {
+        "Deep Learning": [
+          "Study: biology - Fundamentals",
+          "Study: biology - Core Concepts",
+          "Study: biology - Advanced Topics",
+          "Study: biology - Mastery"
+        ],
+        "Practice & Application": [
+          "Practice: biology exercises",
+          "Apply: biology to real scenarios",
+          "Practice: biology problems",
+          "Apply: Intermediate skills"
+        ],
+        "Building & Projects": [
+          "Build: a 3d web for biology - Phase 1",
+          "Build: a 3d web for biology - Phase 2",
+          "Build: a 3d web for biology - Phase 3",
+          "Build: a 3d web for biology - Final touches"
+        ],
+        "Review & Reflection": [
+          "Weekly review: wins/blockers",
+          "Progress assessment",
+          "Next week planning",
+          "Skill gap analysis"
+        ]
+      },
+      "summary": "Your personalized 3-year plan for biology. Based on your Intermediate skill level and Knowledge focus area."
+    },
+    "createdAt": "2026-03-17T17:12:17.306Z",
+    "updatedAt": "2026-03-17T17:12:17.306Z"
+  },
+  {
+    "_id": "1773831230580",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Knowledge",
+      "learningGoals": "computer science",
+      "actionPlans": "get good cgpa",
+      "buildingProjects": "make my all assessment",
+      "productivityGoals": "job ",
+      "duration": "5",
+      "timeAllocation": "18",
+      "interests": [],
+      "strengths": "quick leaner",
+      "weaknesses": "time"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Reflection",
+        "1": "Deep Learning",
+        "2": "Practice & Application",
+        "3": "Deep Learning",
+        "4": "Practice & Application",
+        "5": "Building & Projects",
+        "6": "Review & Planning"
+      },
+      "curriculum": {
+        "Deep Learning": [
+          "Study: computer science - Fundamentals",
+          "Study: computer science - Core Concepts",
+          "Study: computer science - Advanced Topics",
+          "Study: computer science - Mastery"
+        ],
+        "Practice & Application": [
+          "Practice: computer science exercises",
+          "Apply: computer science to real scenarios",
+          "Practice: computer science problems",
+          "Apply: Intermediate skills"
+        ],
+        "Building & Projects": [
+          "Build: make my all assessment - Phase 1",
+          "Build: make my all assessment - Phase 2",
+          "Build: make my all assessment - Phase 3",
+          "Build: make my all assessment - Final touches"
+        ],
+        "Review & Reflection": [
+          "Weekly review: wins/blockers",
+          "Progress assessment",
+          "Next week planning",
+          "Skill gap analysis"
+        ]
+      },
+      "summary": "Your personalized 5-year plan for computer science. Based on your Intermediate skill level and Knowledge focus area."
+    },
+    "createdAt": "2026-03-18T10:53:50.580Z",
+    "updatedAt": "2026-03-18T10:53:50.580Z"
+  },
+  {
+    "_id": "1773834217010",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Projects",
+      "learningGoals": "pyhton",
+      "actionPlans": "10 coding ",
+      "buildingProjects": "web app for fianace",
+      "productivityGoals": "e commerce",
+      "duration": "3",
+      "timeAllocation": "15",
+      "interests": [],
+      "strengths": "quick learner",
+      "weaknesses": "time shortage"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "pyhton Study",
+        "2": "10 coding Practice",
+        "3": "pyhton Study",
+        "4": "10 coding Practice",
+        "5": "web app for fianace Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "pyhton Study": [
+          "Learn pyhton - basics and fundamentals",
+          "Understand pyhton core concepts",
+          "Study pyhton advanced topics",
+          "Master pyhton fundamentals",
+          "Deep dive into pyhton theory",
+          "pyhton foundations",
+          "Advanced pyhton concepts",
+          "pyhton best practices",
+          "pyhton case studies",
+          "Expert-level pyhton",
+          "pyhton mastery",
+          "Complete pyhton review"
+        ],
+        "10 coding Practice": [
+          "Practice 10 coding exercises",
+          "Apply pyhton to 10 coding",
+          "10 coding problem solving",
+          "Hands-on 10 coding work",
+          "10 coding drills and repetitions",
+          "Test 10 coding knowledge",
+          "10 coding practice tasks",
+          "Strengthen 10 coding skills",
+          "10 coding real-world application",
+          "Refine 10 coding techniques",
+          "10 coding challenges",
+          "10 coding review"
+        ],
+        "web app for fianace Work": [
+          "Work on web app for fianace - Phase 1 Planning",
+          "Develop web app for fianace core features",
+          "Build web app for fianace components",
+          "Test web app for fianace functionality",
+          "Debug and fix web app for fianace issues",
+          "Improve web app for fianace performance",
+          "Add web app for fianace new functionality",
+          "Complete web app for fianace milestone",
+          "Review web app for fianace progress",
+          "Finalize web app for fianace features",
+          "Polish web app for fianace for launch",
+          "Launch web app for fianace"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 3-year pyhton plan focused on web app for fianace. Based on your Intermediate skill level, Projects focus, and 15 hours/week dedication."
+    },
+    "createdAt": "2026-03-18T11:43:37.010Z",
+    "updatedAt": "2026-03-18T11:43:37.010Z"
+  },
+  {
+    "_id": "1774189131520",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Skills",
+      "learningGoals": "prosthodonthics orthodontics ",
+      "actionPlans": "full course",
+      "buildingProjects": "web app",
+      "productivityGoals": "managing my e commerce",
+      "duration": "3",
+      "timeAllocation": "15",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "prosthodonthics orthodontics Study",
+        "2": "full course Practice",
+        "3": "prosthodonthics orthodontics Study",
+        "4": "full course Practice",
+        "5": "web app Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "prosthodonthics orthodontics Study": [
+          "Learn prosthodonthics orthodontics - basics and fundamentals",
+          "Understand prosthodonthics orthodontics core concepts",
+          "Study prosthodonthics orthodontics advanced topics",
+          "Master prosthodonthics orthodontics fundamentals",
+          "Deep dive into prosthodonthics orthodontics theory",
+          "prosthodonthics orthodontics foundations",
+          "Advanced prosthodonthics orthodontics concepts",
+          "prosthodonthics orthodontics best practices",
+          "prosthodonthics orthodontics case studies",
+          "Expert-level prosthodonthics orthodontics",
+          "prosthodonthics orthodontics mastery",
+          "Complete prosthodonthics orthodontics review"
+        ],
+        "full course Practice": [
+          "Practice full course exercises",
+          "Apply prosthodonthics orthodontics to full course",
+          "full course problem solving",
+          "Hands-on full course work",
+          "full course drills and repetitions",
+          "Test full course knowledge",
+          "full course practice tasks",
+          "Strengthen full course skills",
+          "full course real-world application",
+          "Refine full course techniques",
+          "full course challenges",
+          "full course review"
+        ],
+        "web app Work": [
+          "Work on web app - Phase 1 Planning",
+          "Develop web app core features",
+          "Build web app components",
+          "Test web app functionality",
+          "Debug and fix web app issues",
+          "Improve web app performance",
+          "Add web app new functionality",
+          "Complete web app milestone",
+          "Review web app progress",
+          "Finalize web app features",
+          "Polish web app for launch",
+          "Launch web app"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 3-year prosthodonthics orthodontics plan focused on web app. Based on your Beginner skill level, Skills focus, and 15 hours/week dedication."
+    },
+    "createdAt": "2026-03-22T14:18:51.520Z",
+    "updatedAt": "2026-03-22T14:18:51.520Z"
+  },
+  {
+    "_id": "1774554533036",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Skills",
+      "learningGoals": "python",
+      "actionPlans": "10 coding problems",
+      "buildingProjects": "web app",
+      "productivityGoals": "cto",
+      "duration": "3",
+      "timeAllocation": "19",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "python Study",
+        "2": "10 coding problems Practice",
+        "3": "python Study",
+        "4": "10 coding problems Practice",
+        "5": "web app Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "python Study": [
+          "Learn python - basics and fundamentals",
+          "Understand python core concepts",
+          "Study python advanced topics",
+          "Master python fundamentals",
+          "Deep dive into python theory",
+          "python foundations",
+          "Advanced python concepts",
+          "python best practices",
+          "python case studies",
+          "Expert-level python",
+          "python mastery",
+          "Complete python review"
+        ],
+        "10 coding problems Practice": [
+          "Practice 10 coding problems exercises",
+          "Apply python to 10 coding problems",
+          "10 coding problems problem solving",
+          "Hands-on 10 coding problems work",
+          "10 coding problems drills and repetitions",
+          "Test 10 coding problems knowledge",
+          "10 coding problems practice tasks",
+          "Strengthen 10 coding problems skills",
+          "10 coding problems real-world application",
+          "Refine 10 coding problems techniques",
+          "10 coding problems challenges",
+          "10 coding problems review"
+        ],
+        "web app Work": [
+          "Work on web app - Phase 1 Planning",
+          "Develop web app core features",
+          "Build web app components",
+          "Test web app functionality",
+          "Debug and fix web app issues",
+          "Improve web app performance",
+          "Add web app new functionality",
+          "Complete web app milestone",
+          "Review web app progress",
+          "Finalize web app features",
+          "Polish web app for launch",
+          "Launch web app"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 3-year python plan focused on web app. Based on your Beginner skill level, Skills focus, and 19 hours/week dedication."
+    },
+    "createdAt": "2026-03-26T19:48:53.036Z",
+    "updatedAt": "2026-03-26T19:48:53.036Z"
+  },
+  {
+    "_id": "1774778010461",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Skills",
+      "learningGoals": "python",
+      "actionPlans": "codig",
+      "buildingProjects": "web app",
+      "productivityGoals": "cto ",
+      "duration": "1",
+      "timeAllocation": "12",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage"
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "python Study",
+        "2": "codig Practice",
+        "3": "python Study",
+        "4": "codig Practice",
+        "5": "web app Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "python Study": [
+          "Learn python - basics and fundamentals",
+          "Understand python core concepts",
+          "Study python advanced topics",
+          "Master python fundamentals",
+          "Deep dive into python theory",
+          "python foundations",
+          "Advanced python concepts",
+          "python best practices",
+          "python case studies",
+          "Expert-level python",
+          "python mastery",
+          "Complete python review"
+        ],
+        "codig Practice": [
+          "Practice codig exercises",
+          "Apply python to codig",
+          "codig problem solving",
+          "Hands-on codig work",
+          "codig drills and repetitions",
+          "Test codig knowledge",
+          "codig practice tasks",
+          "Strengthen codig skills",
+          "codig real-world application",
+          "Refine codig techniques",
+          "codig challenges",
+          "codig review"
+        ],
+        "web app Work": [
+          "Work on web app - Phase 1 Planning",
+          "Develop web app core features",
+          "Build web app components",
+          "Test web app functionality",
+          "Debug and fix web app issues",
+          "Improve web app performance",
+          "Add web app new functionality",
+          "Complete web app milestone",
+          "Review web app progress",
+          "Finalize web app features",
+          "Polish web app for launch",
+          "Launch web app"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 1-year python plan focused on web app. Based on your Intermediate skill level, Skills focus, and 12 hours/week dedication."
+    },
+    "createdAt": "2026-03-29T09:53:30.461Z",
+    "updatedAt": "2026-03-29T09:53:30.461Z"
+  },
+  {
+    "_id": "1775385271835",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Skills",
+      "learningGoals": "pyhton",
+      "actionPlans": "10 coding problems ",
+      "buildingProjects": "web app",
+      "productivityGoals": "i work in my fathers company",
+      "duration": "5",
+      "timeAllocation": "19",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage",
+      "aiConfig": {
+        "provider": "default",
+        "apiKey": "AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM",
+        "baseUrl": "",
+        "model": ""
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "pyhton Study",
+        "2": "10 coding problems Practice",
+        "3": "pyhton Study",
+        "4": "10 coding problems Practice",
+        "5": "web app Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "pyhton Study": [
+          "Learn pyhton - basics and fundamentals",
+          "Understand pyhton core concepts",
+          "Study pyhton advanced topics",
+          "Master pyhton fundamentals",
+          "Deep dive into pyhton theory",
+          "pyhton foundations",
+          "Advanced pyhton concepts",
+          "pyhton best practices",
+          "pyhton case studies",
+          "Expert-level pyhton",
+          "pyhton mastery",
+          "Complete pyhton review"
+        ],
+        "10 coding problems Practice": [
+          "Practice 10 coding problems exercises",
+          "Apply pyhton to 10 coding problems",
+          "10 coding problems problem solving",
+          "Hands-on 10 coding problems work",
+          "10 coding problems drills and repetitions",
+          "Test 10 coding problems knowledge",
+          "10 coding problems practice tasks",
+          "Strengthen 10 coding problems skills",
+          "10 coding problems real-world application",
+          "Refine 10 coding problems techniques",
+          "10 coding problems challenges",
+          "10 coding problems review"
+        ],
+        "web app Work": [
+          "Work on web app - Phase 1 Planning",
+          "Develop web app core features",
+          "Build web app components",
+          "Test web app functionality",
+          "Debug and fix web app issues",
+          "Improve web app performance",
+          "Add web app new functionality",
+          "Complete web app milestone",
+          "Review web app progress",
+          "Finalize web app features",
+          "Polish web app for launch",
+          "Launch web app"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 5-year pyhton plan focused on web app. Based on your Beginner skill level, Skills focus, and 19 hours/week dedication."
+    },
+    "createdAt": "2026-04-05T10:34:31.835Z",
+    "updatedAt": "2026-04-05T10:34:31.835Z"
+  },
+  {
+    "_id": "1775467787713",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Projects",
+      "learningGoals": "pyhton",
+      "actionPlans": "10 coding",
+      "buildingProjects": "web",
+      "productivityGoals": "e commerce",
+      "duration": "2",
+      "timeAllocation": "19",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage",
+      "aiConfig": {
+        "provider": "custom",
+        "apiKey": "AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM",
+        "baseUrl": "gemini-flash-latest:generateContent\" \\   -H 'Content-Type: application/json' \\   -H 'X-goog-api-key: AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM' \\   -X POST \\   -d '{     \"contents\": [       {         \"parts\": [           {             \"text\": \"Explain how AI works in a few words\"           }         ]       }     ]   }'",
+        "model": "gemini flash"
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "pyhton Study",
+        "2": "10 coding Practice",
+        "3": "pyhton Study",
+        "4": "10 coding Practice",
+        "5": "web Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "pyhton Study": [
+          "Learn pyhton - basics and fundamentals",
+          "Understand pyhton core concepts",
+          "Study pyhton advanced topics",
+          "Master pyhton fundamentals",
+          "Deep dive into pyhton theory",
+          "pyhton foundations",
+          "Advanced pyhton concepts",
+          "pyhton best practices",
+          "pyhton case studies",
+          "Expert-level pyhton",
+          "pyhton mastery",
+          "Complete pyhton review"
+        ],
+        "10 coding Practice": [
+          "Practice 10 coding exercises",
+          "Apply pyhton to 10 coding",
+          "10 coding problem solving",
+          "Hands-on 10 coding work",
+          "10 coding drills and repetitions",
+          "Test 10 coding knowledge",
+          "10 coding practice tasks",
+          "Strengthen 10 coding skills",
+          "10 coding real-world application",
+          "Refine 10 coding techniques",
+          "10 coding challenges",
+          "10 coding review"
+        ],
+        "web Work": [
+          "Work on web - Phase 1 Planning",
+          "Develop web core features",
+          "Build web components",
+          "Test web functionality",
+          "Debug and fix web issues",
+          "Improve web performance",
+          "Add web new functionality",
+          "Complete web milestone",
+          "Review web progress",
+          "Finalize web features",
+          "Polish web for launch",
+          "Launch web"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 2-year pyhton plan focused on web. Based on your Beginner skill level, Projects focus, and 19 hours/week dedication."
+    },
+    "createdAt": "2026-04-06T09:29:47.713Z",
+    "updatedAt": "2026-04-06T09:29:47.713Z"
+  },
+  {
+    "_id": "1776754349554",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Skills",
+      "learningGoals": "python",
+      "actionPlans": "10 coding challenges",
+      "buildingProjects": "web app",
+      "productivityGoals": "cto",
+      "duration": "2",
+      "timeAllocation": "20",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "lazyness",
+      "aiConfig": {
+        "provider": "default",
+        "apiKey": "AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM",
+        "baseUrl": "gemini-flash-latest:generateContent\" \\   -H 'Content-Type: application/json' \\   -H 'X-goog-api-key: AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM' \\   -X POST \\   -d '{     \"contents\": [       {         \"parts\": [           {             \"text\": \"Explain how AI works in a few words\"           }         ]       }     ]   }'",
+        "model": "gemini flash"
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "python Study",
+        "2": "10 coding challenges Practice",
+        "3": "python Study",
+        "4": "10 coding challenges Practice",
+        "5": "web app Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "python Study": [
+          "Learn python - basics and fundamentals",
+          "Understand python core concepts",
+          "Study python advanced topics",
+          "Master python fundamentals",
+          "Deep dive into python theory",
+          "python foundations",
+          "Advanced python concepts",
+          "python best practices",
+          "python case studies",
+          "Expert-level python",
+          "python mastery",
+          "Complete python review"
+        ],
+        "10 coding challenges Practice": [
+          "Practice 10 coding challenges exercises",
+          "Apply python to 10 coding challenges",
+          "10 coding challenges problem solving",
+          "Hands-on 10 coding challenges work",
+          "10 coding challenges drills and repetitions",
+          "Test 10 coding challenges knowledge",
+          "10 coding challenges practice tasks",
+          "Strengthen 10 coding challenges skills",
+          "10 coding challenges real-world application",
+          "Refine 10 coding challenges techniques",
+          "10 coding challenges challenges",
+          "10 coding challenges review"
+        ],
+        "web app Work": [
+          "Work on web app - Phase 1 Planning",
+          "Develop web app core features",
+          "Build web app components",
+          "Test web app functionality",
+          "Debug and fix web app issues",
+          "Improve web app performance",
+          "Add web app new functionality",
+          "Complete web app milestone",
+          "Review web app progress",
+          "Finalize web app features",
+          "Polish web app for launch",
+          "Launch web app"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 2-year python plan focused on web app. Based on your Beginner skill level, Skills focus, and 20 hours/week dedication."
+    },
+    "createdAt": "2026-04-21T06:52:29.554Z",
+    "updatedAt": "2026-04-21T06:52:29.554Z"
+  },
+  {
+    "_id": "1776795963633",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Knowledge",
+      "learningGoals": "pyhton",
+      "actionPlans": "gta",
+      "buildingProjects": "web app",
+      "productivityGoals": "cto",
+      "duration": "5",
+      "timeAllocation": "12",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage",
+      "aiConfig": {
+        "provider": "default",
+        "apiKey": "AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM",
+        "baseUrl": "gemini-flash-latest:generateContent\" \\   -H 'Content-Type: application/json' \\   -H 'X-goog-api-key: AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM' \\   -X POST \\   -d '{     \"contents\": [       {         \"parts\": [           {             \"text\": \"Explain how AI works in a few words\"           }         ]       }     ]   }'",
+        "model": "gemini flash"
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "pyhton Strategy & Planning",
+        "1": "Core pyhton Concepts",
+        "2": "pyhton Web Framework Practice",
+        "3": "Advanced pyhton Techniques",
+        "4": "Backend Logic Development",
+        "5": "Front-End Integration",
+        "6": "Weekly pyhton Progress Review"
+      },
+      "curriculum": {
+        "pyhton Strategy & Planning": [
+          "Define web app architecture",
+          "Choose pyhton web framework (Django/Flask)",
+          "Set up development environment",
+          "Version control with Git",
+          "Project planning and task breakdown",
+          "Database design for web app",
+          "API design fundamentals",
+          "Testing strategy overview",
+          "Deployment considerations",
+          "Security best practices introduction",
+          "User authentication concepts",
+          "Project roadmap creation"
+        ],
+        "Core pyhton Concepts": [
+          "pyhton data types and structures",
+          "Control flow and functions",
+          "Object-oriented programming (OOP)",
+          "Error handling and exceptions",
+          "File I/O and data serialization",
+          "Modules and packages",
+          "Virtual environments and dependency management",
+          "Regular expressions",
+          "Working with dates and times",
+          "pyhton decorators",
+          "Generators and iterators",
+          "Context managers"
+        ],
+        "pyhton Web Framework Practice": [
+          "Django/Flask basics and routing",
+          "Template engines and rendering",
+          "Form handling and validation",
+          "Database interaction with ORM",
+          "Working with HTTP requests and responses",
+          "RESTful API development",
+          "User authentication and authorization",
+          "Session management",
+          "Handling static files and media",
+          "Deployment to a web server (e.g., Heroku)",
+          "Testing web app components",
+          "Security best practices in web apps"
+        ],
+        "Advanced pyhton Techniques": [
+          "Asynchronous programming with asyncio",
+          "Multithreading and multiprocessing",
+          "Working with external APIs",
+          "Web scraping with Beautiful Soup/Scrapy",
+          "Data processing with Pandas",
+          "Machine learning basics with Scikit-learn",
+          "pyhton profiling and optimization",
+          "Code quality tools and linting",
+          "Design patterns in pyhton",
+          "Advanced OOP concepts",
+          "Metaclasses and dynamic programming",
+          "pyhton code documentation"
+        ],
+        "Backend Logic Development": [
+          "Implementing user accounts and profiles",
+          "Handling data persistence and storage",
+          "Creating API endpoints for frontend",
+          "Implementing business logic and algorithms",
+          "Building authentication and authorization mechanisms",
+          "Designing and implementing database schemas",
+          "Integrating with third-party services",
+          "Developing background tasks and queues",
+          "Implementing search functionality",
+          "Optimizing database queries",
+          "Implementing caching mechanisms",
+          "Scaling backend infrastructure"
+        ],
+        "Front-End Integration": [
+          "HTML, CSS, and JavaScript fundamentals",
+          "Using JavaScript frameworks (e.g., React, Vue.js)",
+          "Making API requests from the frontend",
+          "Rendering data from the backend",
+          "Handling user interactions and events",
+          "Implementing responsive design",
+          "Building user interfaces with UI libraries",
+          "Testing frontend components",
+          "Debugging frontend issues",
+          "Integrating with frontend build tools",
+          "Optimizing frontend performance",
+          "Deploying frontend assets"
+        ],
+        "Weekly pyhton Progress Review": [
+          "Review completed tasks and milestones",
+          "Identify roadblocks and challenges",
+          "Plan for the upcoming week",
+          "Reflect on learning and improvements",
+          "Document progress and insights",
+          "Seek feedback and guidance",
+          "Adjust strategy as needed",
+          "Assess time management effectiveness",
+          "Prioritize tasks for next week",
+          "Review code quality and maintainability",
+          "Celebrate accomplishments",
+          "Rest and recharge"
+        ]
+      },
+      "summary": "Your personalized 5-year pyhton plan focused on web app. Starting at Intermediate level with 12 hours/week."
+    },
+    "createdAt": "2026-04-21T18:26:03.633Z",
+    "updatedAt": "2026-04-21T18:26:03.633Z"
+  },
+  {
+    "_id": "1777034782081",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Business",
+      "learningGoals": "bootstrap",
+      "actionPlans": "learn full stack ",
+      "buildingProjects": "multi agent web app for trading",
+      "productivityGoals": "wanna launch startup",
+      "duration": "2",
+      "timeAllocation": "18",
+      "interests": [],
+      "strengths": "quick learner",
+      "weaknesses": "time shortage",
+      "aiConfig": {
+        "provider": "custom",
+        "apiKey": "AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM",
+        "baseUrl": "gemini-flash-latest:generateContent\" \\   -H 'Content-Type: application/json' \\   -H 'X-goog-api-key: AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM' \\   -X POST \\   -d '{     \"contents\": [       {         \"parts\": [           {             \"text\": \"Explain how AI works in a few words\"           }         ]       }     ]   }'",
+        "model": "gemini flash"
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "bootstrap Study",
+        "2": "learn full stack Practice",
+        "3": "bootstrap Study",
+        "4": "learn full stack Practice",
+        "5": "multi agent web app for trading Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "bootstrap Study": [
+          "Learn bootstrap - basics and fundamentals",
+          "Understand bootstrap core concepts",
+          "Study bootstrap advanced topics",
+          "Master bootstrap fundamentals",
+          "Deep dive into bootstrap theory",
+          "bootstrap foundations",
+          "Advanced bootstrap concepts",
+          "bootstrap best practices",
+          "bootstrap case studies",
+          "Expert-level bootstrap",
+          "bootstrap mastery",
+          "Complete bootstrap review"
+        ],
+        "learn full stack Practice": [
+          "Practice learn full stack exercises",
+          "Apply bootstrap to learn full stack",
+          "learn full stack problem solving",
+          "Hands-on learn full stack work",
+          "learn full stack drills and repetitions",
+          "Test learn full stack knowledge",
+          "learn full stack practice tasks",
+          "Strengthen learn full stack skills",
+          "learn full stack real-world application",
+          "Refine learn full stack techniques",
+          "learn full stack challenges",
+          "learn full stack review"
+        ],
+        "multi agent web app for trading Work": [
+          "Work on multi agent web app for trading - Phase 1 Planning",
+          "Develop multi agent web app for trading core features",
+          "Build multi agent web app for trading components",
+          "Test multi agent web app for trading functionality",
+          "Debug and fix multi agent web app for trading issues",
+          "Improve multi agent web app for trading performance",
+          "Add multi agent web app for trading new functionality",
+          "Complete multi agent web app for trading milestone",
+          "Review multi agent web app for trading progress",
+          "Finalize multi agent web app for trading features",
+          "Polish multi agent web app for trading for launch",
+          "Launch multi agent web app for trading"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 2-year bootstrap plan focused on multi agent web app for trading. Based on your Intermediate skill level, Business focus, and 18 hours/week dedication."
+    },
+    "createdAt": "2026-04-24T12:46:22.081Z",
+    "updatedAt": "2026-04-24T12:46:22.081Z"
+  },
+  {
+    "_id": "1777747917468",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Intermediate",
+      "focusArea": "Knowledge",
+      "learningGoals": "python",
+      "actionPlans": "10 coding problems",
+      "buildingProjects": "web app",
+      "productivityGoals": "to launch the startup",
+      "duration": "3",
+      "timeAllocation": "13",
+      "interests": [],
+      "strengths": "smart",
+      "weaknesses": "time shortage",
+      "aiConfig": {
+        "provider": "default",
+        "apiKey": "AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM",
+        "baseUrl": "gemini-flash-latest:generateContent\" \\   -H 'Content-Type: application/json' \\   -H 'X-goog-api-key: AIzaSyDE_Z6A46cWTfhAOS1Yzr0Z267F5fj5qxM' \\   -X POST \\   -d '{     \"contents\": [       {         \"parts\": [           {             \"text\": \"Explain how AI works in a few words\"           }         ]       }     ]   }'",
+        "model": "gemini flash"
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Python Planning & Review",
+        "1": "Core Python Concepts",
+        "2": "Python Problem Solving",
+        "3": "Flask Framework Study",
+        "4": "Database Integration (SQL)",
+        "5": "Web App Development",
+        "6": "Weekly Progress Review"
+      },
+      "curriculum": {
+        "Python Planning & Review": [
+          "Goal setting & roadmap review",
+          "Progress tracking & analysis",
+          "Identify learning gaps",
+          "Adjust learning strategy",
+          "Time management techniques",
+          "Resource allocation",
+          "Upcoming topics overview",
+          "Code review best practices",
+          "Startup progress assessment",
+          "Burnout prevention strategies",
+          "Milestone planning",
+          "Reflect on learnings"
+        ],
+        "Core Python Concepts": [
+          "Data Structures in Python",
+          "Object-Oriented Programming (OOP)",
+          "Python Modules and Packages",
+          "Error Handling and Exceptions",
+          "File I/O Operations",
+          "Regular Expressions",
+          "Decorators and Generators",
+          "Concurrency and Parallelism",
+          "Testing with unittest",
+          "Python Standard Library",
+          "Data Serialization (JSON, Pickle)",
+          "Virtual Environments"
+        ],
+        "Python Problem Solving": [
+          "LeetCode Easy - Python",
+          "LeetCode Medium - Python",
+          "HackerRank Python Challenges",
+          "Codewars Python Kata",
+          "Algorithm Design & Analysis",
+          "Data Manipulation with Pandas",
+          "Web Scraping with Beautiful Soup",
+          "API Integration with Requests",
+          "Data Visualization with Matplotlib",
+          "Python scripting for automation",
+          "Practice coding interview questions",
+          "Refactoring existing code"
+        ],
+        "Flask Framework Study": [
+          "Flask Installation & Setup",
+          "Routing and View Functions",
+          "Templates and Jinja2",
+          "Forms and User Input",
+          "Database Integration (ORM)",
+          "Session Management",
+          "User Authentication",
+          "RESTful APIs with Flask",
+          "Deployment with Docker",
+          "Flask Extensions (e.g., Flask-SQLAlchemy)",
+          "Testing Flask Applications",
+          "Advanced Flask Techniques"
+        ],
+        "Database Integration (SQL)": [
+          "SQL Fundamentals (SELECT, INSERT, UPDATE, DELETE)",
+          "Database Schema Design",
+          "SQL Joins and Subqueries",
+          "Database Normalization",
+          "ORM (Object-Relational Mapping)",
+          "Database Transactions",
+          "Database Security",
+          "Database Performance Optimization",
+          "PostgreSQL or MySQL setup",
+          "SQLAlchemy integration with Flask",
+          "Database migrations",
+          "Database backups and restores"
+        ],
+        "Web App Development": [
+          "Frontend Development (HTML, CSS, JavaScript)",
+          "UI/UX Design Principles",
+          "Backend Development with Flask",
+          "API Design and Implementation",
+          "Database Integration",
+          "User Authentication and Authorization",
+          "Deployment to a Cloud Platform (AWS, Heroku)",
+          "Testing and Debugging",
+          "Version Control with Git",
+          "Continuous Integration/Continuous Deployment (CI/CD)",
+          "Performance Optimization",
+          "Scalability Considerations"
+        ],
+        "Weekly Progress Review": [
+          "Review completed tasks",
+          "Identify roadblocks and challenges",
+          "Plan for the next week",
+          "Track time spent on each task",
+          "Reflect on learnings",
+          "Assess progress towards goals",
+          "Adjust priorities if needed",
+          "Seek feedback from mentors or peers",
+          "Document progress and learnings",
+          "Celebrate successes",
+          "Identify areas for improvement",
+          "Review startup progress"
+        ]
+      },
+      "summary": "Your personalized 3-year python plan focused on web app. Starting at Intermediate level with 13 hours/week."
+    },
+    "createdAt": "2026-05-02T18:51:57.468Z",
+    "updatedAt": "2026-05-02T18:51:57.468Z"
+  },
+  {
+    "_id": "1784963807003",
+    "userId": "anonymous",
+    "formData": {
+      "field": "Technology",
+      "currentSkill": "Beginner",
+      "focusArea": "Skills",
+      "learningGoals": "computer sci",
+      "actionPlans": "complete 10 days coding task",
+      "buildingProjects": "planzio",
+      "productivityGoals": "cto",
+      "duration": "1",
+      "timeAllocation": "1",
+      "interests": [],
+      "strengths": "creative",
+      "weaknesses": "time shortage",
+      "aiConfig": {
+        "provider": "ollama",
+        "apiKey": "AIzaSyAHWTWyBtgZt4mhCq-5KkyiqfrptDQFJRI",
+        "baseUrl": "http://localhost:11434",
+        "model": "gemma4:31b-cloud"
+      }
+    },
+    "generatedPlan": {
+      "weekRhythm": {
+        "0": "Review & Plan",
+        "1": "computer sci Study",
+        "2": "complete 10 days coding task Practice",
+        "3": "computer sci Study",
+        "4": "complete 10 days coding task Practice",
+        "5": "planzio Work",
+        "6": "Weekly Review"
+      },
+      "curriculum": {
+        "computer sci Study": [
+          "Learn computer sci - basics and fundamentals",
+          "Understand computer sci core concepts",
+          "Study computer sci advanced topics",
+          "Master computer sci fundamentals",
+          "Deep dive into computer sci theory",
+          "computer sci foundations",
+          "Advanced computer sci concepts",
+          "computer sci best practices",
+          "computer sci case studies",
+          "Expert-level computer sci",
+          "computer sci mastery",
+          "Complete computer sci review"
+        ],
+        "complete 10 days coding task Practice": [
+          "Practice complete 10 days coding task exercises",
+          "Apply computer sci to complete 10 days coding task",
+          "complete 10 days coding task problem solving",
+          "Hands-on complete 10 days coding task work",
+          "complete 10 days coding task drills and repetitions",
+          "Test complete 10 days coding task knowledge",
+          "complete 10 days coding task practice tasks",
+          "Strengthen complete 10 days coding task skills",
+          "complete 10 days coding task real-world application",
+          "Refine complete 10 days coding task techniques",
+          "complete 10 days coding task challenges",
+          "complete 10 days coding task review"
+        ],
+        "planzio Work": [
+          "Work on planzio - Phase 1 Planning",
+          "Develop planzio core features",
+          "Build planzio components",
+          "Test planzio functionality",
+          "Debug and fix planzio issues",
+          "Improve planzio performance",
+          "Add planzio new functionality",
+          "Complete planzio milestone",
+          "Review planzio progress",
+          "Finalize planzio features",
+          "Polish planzio for launch",
+          "Launch planzio"
+        ],
+        "Review & Plan": [
+          "Weekly review: wins and blockers",
+          "Progress assessment and metrics",
+          "Next week planning and goals",
+          "Skill gap analysis",
+          "Goal review and adjustments",
+          "Plan refinements",
+          "Rest and recovery time",
+          "Self-reflection and growth",
+          "Achievement tracking",
+          "Strategy review",
+          "Motivation check",
+          "Next phase planning"
+        ]
+      },
+      "summary": "Your personalized 1-year computer sci plan focused on planzio. Based on your Beginner skill level, Skills focus, and 1 hours/week dedication."
+    },
+    "createdAt": "2026-07-25T07:16:47.003Z",
+    "updatedAt": "2026-07-25T07:16:47.003Z"
+  }
+]

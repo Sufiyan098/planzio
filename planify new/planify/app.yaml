@@ -1,0 +1,13 @@
+runtime: nodejs18
+
+env: standard
+
+entrypoint: npm start
+
+automatic_scaling:
+  min_instances: 1
+  max_instances: 10
+
+env_variables:
+  NODE_ENV: "production"
+  NEXT_TELEMETRY_DISABLED: "1"
